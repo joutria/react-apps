@@ -1,8 +1,8 @@
 import { render, screen } from '@testing-library/react';
+import { expect, test } from 'vitest';
 import App from './App';
 
-test('renders learn react link', () => {
+test('renders the app heading', () => {
   render(<App />);
-  const linkElement = screen.getByText(/learn react/i);
-  expect(linkElement).toBeInTheDocument();
+  expect(screen.getByText(/react apps/i)).toBeTruthy();
 });
