@@ -1,0 +1,5 @@
+# Netlify's dashboard still has the old Create React App settings
+# (npm run build, publish "build"). This file overrides them for Vite.
+[build]
+  command = "pnpm build"
+  publish = "dist"
